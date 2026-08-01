@@ -1,4 +1,5 @@
 import { Routes, Route } from "react-router-dom";
+import { Analytics } from "@vercel/analytics/react";
 import Home from "./pages/Home";
 import PublicRoute from "./components/PublicRoute";
 import Login from "./pages/Login";
@@ -66,7 +67,8 @@ import ChangePassword from "./pages/ChangePassword";
 import Logout from "./pages/Logout";
 function App() {
   return (
-    <Routes>
+    <>
+      <Routes>
       <Route path="/" element={<Home />} />
       <Route
         path="/login"
@@ -686,7 +688,9 @@ function App() {
           </ProtectedRoute>
         }
       />
-    </Routes>
+      </Routes>
+      <Analytics />
+    </>
   );
 }
 export default App;
