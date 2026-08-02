@@ -712,8 +712,7 @@
 @media (max-width:992px){
 
 .sidebar{
-
-transform:translateX(-100%);
+width:250px;
 
 }
 
